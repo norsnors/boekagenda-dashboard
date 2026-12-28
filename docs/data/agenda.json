@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:53:31+01:00",
+  "generated_at": "2026-12-28T14:59:11+01:00",
   "companies": [
     {
       "name": "ASML",
@@ -13,7 +13,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -21,7 +21,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Meta",
@@ -43,7 +43,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Microsoft",
@@ -65,7 +65,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "SK Hynix",
@@ -87,7 +87,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Samsung",
@@ -109,7 +109,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Tesla",
@@ -131,7 +131,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Apple",
@@ -153,7 +153,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "ING",
@@ -167,7 +167,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -175,7 +175,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Intel",
@@ -197,7 +197,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "KPN",
@@ -211,7 +211,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -219,7 +219,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "WDP",
@@ -241,7 +241,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "AkzoNobel",
@@ -263,7 +263,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Alphabet",
@@ -285,7 +285,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Novo Nordisk",
@@ -299,7 +299,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -307,7 +307,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Amazon",
@@ -329,7 +329,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "ArcelorMittal",
@@ -343,7 +343,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -351,7 +351,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Nintendo",
@@ -365,7 +365,7 @@
       "time_known": false,
       "time_source": null,
       "session": "onbekend",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -373,7 +373,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Shell",
@@ -387,7 +387,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -395,7 +395,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Magnum Ice Cream Company",
@@ -409,7 +409,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -417,7 +417,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Philips",
@@ -439,7 +439,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "ABN Amro",
@@ -453,7 +453,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -461,7 +461,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Heineken",
@@ -475,7 +475,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -483,7 +483,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "NN Group",
@@ -497,7 +497,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -505,7 +505,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Adyen",
@@ -519,7 +519,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -527,7 +527,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Relx",
@@ -541,7 +541,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -549,7 +549,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Unilever",
@@ -563,7 +563,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -571,7 +571,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Wereldhave",
@@ -585,7 +585,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -593,7 +593,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "ASR Nederland",
@@ -607,7 +607,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -615,7 +615,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Ahold Delhaize",
@@ -629,7 +629,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -637,7 +637,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Randstad",
@@ -651,7 +651,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -659,7 +659,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Aegon",
@@ -673,7 +673,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -681,7 +681,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "BAM (Koninklijke BAM Groep)",
@@ -695,7 +695,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -703,7 +703,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "DSM Firmenich",
@@ -717,7 +717,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -725,7 +725,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "SBM Offshore",
@@ -739,7 +739,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -747,7 +747,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Heijmans",
@@ -761,7 +761,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -769,7 +769,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "IMCD",
@@ -783,7 +783,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -791,7 +791,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "ASM International",
@@ -805,7 +805,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -813,7 +813,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Aalberts",
@@ -827,7 +827,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -835,7 +835,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Nvidia",
@@ -857,7 +857,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Wolters Kluwer",
@@ -871,7 +871,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -879,7 +879,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Air France-KLM",
@@ -893,7 +893,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -901,7 +901,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Besi (BE Semiconductor)",
@@ -915,7 +915,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -923,7 +923,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Pharming",
@@ -945,7 +945,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "UMG (Universal Music Group)",
@@ -967,7 +967,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "CVC Capital",
@@ -989,7 +989,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Volkswagen",
@@ -1011,7 +1011,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Foxconn (Hon Hai Precision)",
@@ -1033,7 +1033,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Fastned",
@@ -1047,7 +1047,7 @@
       "time_known": true,
       "time_source": "convention",
       "session": "voorbeurs",
-      "status": "bevestigd",
+      "status": "verwacht",
       "manual": false,
       "note": null,
       "changed_since_yesterday": false,
@@ -1055,7 +1055,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "InPost",
@@ -1077,7 +1077,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Exor",
@@ -1099,7 +1099,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Micron",
@@ -1121,7 +1121,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Ubisoft",
@@ -1143,7 +1143,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": true,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "Prosus",
@@ -1165,7 +1165,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": true,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     },
     {
       "name": "ASN Bank",
@@ -1187,7 +1187,7 @@
       "date_source": "yahoo",
       "event": null,
       "check": false,
-      "fetched_at": "2026-12-28T13:53:31+01:00"
+      "fetched_at": "2026-12-28T14:59:11+01:00"
     }
   ]
 }
